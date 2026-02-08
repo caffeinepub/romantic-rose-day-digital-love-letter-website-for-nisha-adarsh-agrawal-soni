@@ -1,0 +1,241 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-implement-a-brand-new-promise-day-single-page-experience-inside-the-existing-react-app-while-keeping-the-current-rose-day-experience-available-and-unchanged",
+      "featureTitle": "Implement a brand-new Promise Day single-page experience inside the existing React app while keeping the current Rose Day experience available and unchanged.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/TopNav.tsx",
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-the-promise-day-theme-and-design-system-soft-ivory-blush-pink-pastel-red-and-gold-tones-with-minimal-elegant-styling-calm-animations-gentle-floating-lights-and-subtle-heart-glow-ensure-it-is-responsive-and-respects-reduced-motion-preferences",
+      "featureTitle": "Create the Promise Day theme and design system (soft ivory, blush pink, pastel red, and gold tones) with minimal, elegant styling, calm animations, gentle floating lights, and subtle heart glow; ensure it is responsive and respects reduced-motion preferences.",
+      "files": [
+        "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-promise-day-hero-section-with-exact-text-title-nisha-these-are-my-promises-to-you-and-subtitle-not-just-for-today-but-for-a-lifetime-including-a-slow-glowing-heart-or-infinity-symbol-animation",
+      "featureTitle": "Implement the Promise Day Hero section with exact text: title “Nisha, These Are My Promises to You” and subtitle “Not just for today… but for a lifetime.”, including a slow-glowing heart or infinity symbol animation.",
+      "files": [
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+        "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-from-my-heart-section-containing-a-sincere-message-written-from-adarsh-that-emphasizes-trust-loyalty-emotional-safety-and-choosing-her-every-day-tone-must-be-honest-emotional-and-not-exaggerated",
+      "featureTitle": "Add a “From My Heart” section containing a sincere message written from Adarsh that emphasizes trust, loyalty, emotional safety, and choosing her every day; tone must be honest, emotional, and not exaggerated.",
+      "files": [
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+        "frontend/src/experiences/PromiseDay/sections/FromMyHeartSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-promise-cards-section-that-displays-the-provided-sample-promises-as-elegant-cards-that-gently-flip-or-fade-in-each-card-reveals-a-softer-deeper-line-on-hover-desktop-or-tap-mobile",
+      "featureTitle": "Create a “Promise Cards” section that displays the provided sample promises as elegant cards that gently flip or fade in; each card reveals a softer/deeper line on hover (desktop) or tap (mobile).",
+      "files": [
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+        "frontend/src/experiences/PromiseDay/promiseDayContent.ts",
+        "frontend/src/experiences/PromiseDay/sections/PromiseCardsSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-interactive-promise-quiz-my-heart-s-promises-as-a-calm-emotional-interaction-where-the-user-chooses-how-much-they-believe-each-promise-using-buttons-forever-always-with-all-my-heart-and-shows-the-exact-result-message-every-promise-i-make-is-written-with-my-soul-and-sealed-with-love",
+      "featureTitle": "Implement the “Interactive Promise Quiz – My Heart’s Promises” as a calm, emotional interaction where the user chooses how much they believe each promise using buttons (Forever / Always / With All My Heart) and shows the exact result message: “Every promise I make is written with my soul… and sealed with love.”",
+      "files": [
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+        "frontend/src/experiences/PromiseDay/sections/PromiseQuizSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-trust-forever-section-with-text-focused-on-safety-faith-and-emotional-strength-and-include-visuals-representing-lock-key-joined-hands-and-infinity-loop-as-icons-or-illustrations-consistent-with-the-promise-day-style",
+      "featureTitle": "Add a “Trust & Forever” section with text focused on safety, faith, and emotional strength, and include visuals representing lock & key, joined hands, and infinity loop (as icons or illustrations) consistent with the Promise Day style.",
+      "files": [
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+        "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-looking-ahead-section-that-gently-transitions-toward-future-proposal-marriage-themes-and-includes-the-exact-line-these-promises-are-my-way-of-saying-i-choose-you-forever",
+      "featureTitle": "Add a “Looking Ahead” section that gently transitions toward future proposal/marriage themes and includes the exact line: “These promises are my way of saying… I choose you forever.”",
+      "files": [
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+        "frontend/src/experiences/PromiseDay/sections/LookingAheadSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-promise-day-footer-that-displays-the-exact-text-with-truth-trust-and-all-my-love-adarsh",
+      "featureTitle": "Implement a Promise Day footer that displays the exact text: “With truth, trust, and all my love — Adarsh”.",
+      "files": [
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+        "frontend/src/experiences/PromiseDay/components/PromiseFooter.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-optional-promise-day-background-music-soft-instrumental-piano-using-the-same-safe-autoplay-behavior-autoplay-muted-and-user-controls-for-play-pause-and-mute-unmute-ensure-any-on-screen-prompt-text-is-in-english",
+      "featureTitle": "Add optional Promise Day background music (soft instrumental/piano) using the same safe autoplay behavior (autoplay muted) and user controls for play/pause and mute/unmute; ensure any on-screen prompt text is in English.",
+      "files": [
+        "frontend/src/components/BackgroundMusicControls.tsx",
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-user-facing-document-metadata-for-the-promise-day-experience-html-title-and-description-to-reflect-promise-day-rather-than-rose-day-while-keeping-the-rose-day-experience-metadata-available-if-it-remains-a-separately-accessible-experience",
+      "featureTitle": "Update user-facing document metadata for the Promise Day experience (HTML title and description) to reflect Promise Day rather than Rose Day, while keeping the Rose Day experience metadata available if it remains a separately accessible experience.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx",
+        "frontend/src/hooks/useExperienceMetadata.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-22"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-all-newly-generated-promise-day-images-as-static-assets-under-frontend-public-assets-generated-and-reference-them-directly-from-the-ui-no-backend-image-routing",
+      "featureTitle": "Render all newly generated Promise Day images as static assets under frontend/public/assets/generated and reference them directly from the UI (no backend image routing).",
+      "files": [
+        "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+        "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+        "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-23"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

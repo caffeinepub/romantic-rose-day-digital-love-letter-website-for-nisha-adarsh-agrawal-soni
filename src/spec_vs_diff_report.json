@@ -1,0 +1,82 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T03:08:38.471Z",
+  "summary": "Diff adds a new Promise Day experience alongside the existing Rose Day experience, including Promise-themed sections, styling, overlays, music controls, and runtime metadata switching. However, several acceptance-criteria details are either not evidenced (static assets) or implemented with mismatching exact option text and unclear reduced-motion handling for some animations.",
+  "missing_requirements": [
+    {
+      "id": "REQ-17",
+      "requirement": "Quiz answer buttons must be exactly: “Forever”, “Always”, “With All My Heart”.",
+      "reason": "The quiz options include extra emoji characters, so the button labels do not match the required exact texts.",
+      "evidence": [
+        "frontend/src/experiences/PromiseDay/promiseDayContent.ts"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "requirement": "Animations are subtle and reduced-motion disables or minimizes motion effects across the Promise Day experience.",
+      "reason": "Some Promise Day animations/transitions are implemented without any visible reduced-motion gating in the shown code (hero entrance transition, card 3D flip, quiz animations/celebration). The diff does not provide evidence these are disabled/minimized under prefers-reduced-motion.",
+      "evidence": [
+        "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+        "frontend/src/experiences/PromiseDay/sections/PromiseCardsSection.tsx",
+        "frontend/src/experiences/PromiseDay/sections/PromiseQuizSection.tsx"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "requirement": "Promise Day background music should exist as a static asset and be playable via controls (autoplay muted, fallback to manual).",
+      "reason": "UI references a Promise Day audio file path, but the diff summary shows no added static audio asset under public assets.",
+      "evidence": [
+        "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "requirement": "All newly generated Promise Day images must exist as static assets under frontend/public/assets/generated and be referenced from the UI.",
+      "reason": "The UI references the required generated image paths, but the diff summary does not show any added files under frontend/public/assets/generated, so existence is not evidenced.",
+      "evidence": [
+        "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+        "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+        "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Promise Day footer includes additional copyright/attribution line and external link (caffeine.ai) beyond the required exact footer text.",
+      "reason": "REQ-20 only requests displaying the exact footer text; extra attribution content was not requested.",
+      "evidence": [
+        "frontend/src/experiences/PromiseDay/components/PromiseFooter.tsx"
+      ]
+    },
+    {
+      "description": "Quiz completion view displays a large heart emoji as a celebratory element.",
+      "reason": "REQ-17 requests a gentle celebratory visual effect, but does not request emoji content specifically; this is an unrequested UI element (may still be acceptable).",
+      "evidence": [
+        "frontend/src/experiences/PromiseDay/sections/PromiseQuizSection.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/BackgroundMusicControls.tsx",
+    "frontend/src/components/TopNav.tsx",
+    "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+    "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+    "frontend/src/experiences/PromiseDay/components/PromiseFooter.tsx",
+    "frontend/src/experiences/PromiseDay/promiseDayContent.ts",
+    "frontend/src/experiences/PromiseDay/sections/FromMyHeartSection.tsx",
+    "frontend/src/experiences/PromiseDay/sections/LookingAheadSection.tsx",
+    "frontend/src/experiences/PromiseDay/sections/PromiseCardsSection.tsx",
+    "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+    "frontend/src/experiences/PromiseDay/sections/PromiseQuizSection.tsx",
+    "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx",
+    "frontend/src/hooks/useExperienceMetadata.ts",
+    "frontend/src/index.css",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

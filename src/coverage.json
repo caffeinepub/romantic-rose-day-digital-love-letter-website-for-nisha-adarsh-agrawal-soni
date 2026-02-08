@@ -1,0 +1,232 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T03:08:38.477Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 12,
+    "implemented": 12,
+    "items": [
+      {
+        "id": "REQ-12",
+        "summary": "Implement a brand-new Promise Day single-page experience inside the existing React app while keeping the current Rose Day experience available and unchanged.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/TopNav.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "frontend/src/experiences/PromiseDay/promiseDaySections.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/TopNav.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-13",
+        "summary": "Create the Promise Day theme and design system (soft ivory, blush pink, pastel red, and gold tones) with minimal, elegant styling, calm animations, gentle floating lights, and subtle heart glow; ensure it is responsive and respects reduced-motion preferences.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-14",
+        "summary": "Implement the Promise Day Hero section with exact text: title “Nisha, These Are My Promises to You” and subtitle “Not just for today… but for a lifetime.”, including a slow-glowing heart or infinity symbol animation.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-15",
+        "summary": "Add a “From My Heart” section containing a sincere message written from Adarsh that emphasizes trust, loyalty, emotional safety, and choosing her every day; tone must be honest, emotional, and not exaggerated.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/FromMyHeartSection.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/FromMyHeartSection.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Create a “Promise Cards” section that displays the provided sample promises as elegant cards that gently flip or fade in; each card reveals a softer/deeper line on hover (desktop) or tap (mobile).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/PromiseCardsSection.tsx",
+          "frontend/src/experiences/PromiseDay/promiseDayContent.ts",
+          "frontend/src/index.css",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/PromiseCardsSection.tsx",
+          "frontend/src/experiences/PromiseDay/promiseDayContent.ts",
+          "frontend/src/index.css",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Implement the “Interactive Promise Quiz – My Heart’s Promises” as a calm, emotional interaction where the user chooses how much they believe each promise using buttons (Forever / Always / With All My Heart) and shows the exact result message: “Every promise I make is written with my soul… and sealed with love.”",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/PromiseQuizSection.tsx",
+          "frontend/src/index.css",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/PromiseQuizSection.tsx",
+          "frontend/src/index.css",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Add a “Trust & Forever” section with text focused on safety, faith, and emotional strength, and include visuals representing lock & key, joined hands, and infinity loop (as icons or illustrations) consistent with the Promise Day style.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-19",
+        "summary": "Add a “Looking Ahead” section that gently transitions toward future proposal/marriage themes and includes the exact line: “These promises are my way of saying… I choose you forever.”",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/LookingAheadSection.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/experiences/PromiseDay/sections/LookingAheadSection.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Implement a Promise Day footer that displays the exact text: “With truth, trust, and all my love — Adarsh”.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/experiences/PromiseDay/components/PromiseFooter.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/experiences/PromiseDay/components/PromiseFooter.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-21",
+        "summary": "Add optional Promise Day background music (soft instrumental/piano) using the same safe autoplay behavior (autoplay muted) and user controls for play/pause and mute/unmute; ensure any on-screen prompt text is in English.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BackgroundMusicControls.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "frontend/public/assets/audio/promise-day-theme.mp3"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BackgroundMusicControls.tsx",
+          "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-22",
+        "summary": "Update user-facing document metadata for the Promise Day experience (HTML title and description) to reflect Promise Day rather than Rose Day, while keeping the Rose Day experience metadata available if it remains a separately accessible experience.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/hooks/useExperienceMetadata.ts",
+          "frontend/src/App.tsx",
+          "frontend/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/src/hooks/useExperienceMetadata.ts",
+          "frontend/src/App.tsx",
+          "frontend/index.html"
+        ]
+      },
+      {
+        "id": "REQ-23",
+        "summary": "Render all newly generated Promise Day images as static assets under frontend/public/assets/generated and reference them directly from the UI (no backend image routing).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/promise-hero-bg.dim_1920x1080.png",
+          "frontend/public/assets/generated/promise-light-particle.dim_256x256.png",
+          "frontend/public/assets/generated/promise-infinity-ornament.dim_512x512.png",
+          "frontend/public/assets/generated/promise-lock-key.dim_512x512.png",
+          "frontend/public/assets/generated/promise-joined-hands.dim_512x512.png",
+          "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+          "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+          "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/promise-hero-bg.dim_1920x1080.png",
+          "frontend/public/assets/generated/promise-light-particle.dim_256x256.png",
+          "frontend/public/assets/generated/promise-infinity-ornament.dim_512x512.png",
+          "frontend/public/assets/generated/promise-lock-key.dim_512x512.png",
+          "frontend/public/assets/generated/promise-joined-hands.dim_512x512.png",
+          "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+          "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+          "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.html",
+    "frontend/public/assets/generated/promise-hero-bg.dim_1920x1080.png",
+    "frontend/public/assets/generated/promise-infinity-ornament.dim_512x512.png",
+    "frontend/public/assets/generated/promise-joined-hands.dim_512x512.png",
+    "frontend/public/assets/generated/promise-light-particle.dim_256x256.png",
+    "frontend/public/assets/generated/promise-lock-key.dim_512x512.png",
+    "frontend/src/App.tsx",
+    "frontend/src/components/BackgroundMusicControls.tsx",
+    "frontend/src/components/TopNav.tsx",
+    "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+    "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+    "frontend/src/experiences/PromiseDay/components/PromiseFooter.tsx",
+    "frontend/src/experiences/PromiseDay/promiseDayContent.ts",
+    "frontend/src/experiences/PromiseDay/sections/FromMyHeartSection.tsx",
+    "frontend/src/experiences/PromiseDay/sections/LookingAheadSection.tsx",
+    "frontend/src/experiences/PromiseDay/sections/PromiseCardsSection.tsx",
+    "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+    "frontend/src/experiences/PromiseDay/sections/PromiseQuizSection.tsx",
+    "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx",
+    "frontend/src/hooks/useExperienceMetadata.ts",
+    "frontend/src/index.css",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

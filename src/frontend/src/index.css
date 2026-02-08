@@ -1,0 +1,280 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* Romantic Rose Day Color Palette */
+        --background: 0.145 0.08 15;
+        --foreground: 0.985 0.02 15;
+        --card: 0.205 0.08 15;
+        --card-foreground: 0.985 0.02 15;
+        --popover: 0.269 0.08 15;
+        --popover-foreground: 0.985 0.02 15;
+        --primary: 0.55 0.18 15;
+        --primary-foreground: 0.985 0.02 15;
+        --secondary: 0.75 0.12 25;
+        --secondary-foreground: 0.145 0.08 15;
+        --muted: 0.269 0.08 15;
+        --muted-foreground: 0.708 0.05 15;
+        --accent: 0.371 0.12 15;
+        --accent-foreground: 0.985 0.02 15;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0.02 15;
+        --border: 0.35 0.08 15;
+        --input: 0.35 0.08 15;
+        --ring: 0.708 0.12 15;
+        
+        /* Rose-themed colors */
+        --rose-50: 0.98 0.02 15;
+        --rose-100: 0.95 0.04 15;
+        --rose-200: 0.90 0.08 15;
+        --rose-300: 0.80 0.12 15;
+        --rose-400: 0.70 0.15 15;
+        --rose-500: 0.60 0.18 15;
+        --rose-600: 0.50 0.18 15;
+        --rose-700: 0.40 0.15 15;
+        --rose-800: 0.30 0.12 15;
+        --rose-900: 0.20 0.10 15;
+        --rose-950: 0.15 0.08 15;
+        
+        /* Gold accent */
+        --gold-300: 0.85 0.15 85;
+        --gold-400: 0.75 0.18 85;
+    }
+    
+    /* Promise Day Color Palette */
+    [data-experience='promise'] {
+        --promise-ivory: 0.96 0.01 50;
+        --promise-blush: 0.88 0.06 15;
+        --promise-pastel-red: 0.75 0.10 15;
+        --promise-gold: 0.78 0.12 75;
+        --promise-gold-dark: 0.68 0.14 75;
+        --promise-text: 0.45 0.08 15;
+        --promise-text-dark: 0.30 0.10 15;
+    }
+
+    .dark {
+        --background: 0.145 0.08 15;
+        --foreground: 0.985 0.02 15;
+        --card: 0.205 0.08 15;
+        --card-foreground: 0.985 0.02 15;
+        --popover: 0.269 0.08 15;
+        --popover-foreground: 0.985 0.02 15;
+        --primary: 0.55 0.18 15;
+        --primary-foreground: 0.985 0.02 15;
+        --secondary: 0.269 0.08 15;
+        --secondary-foreground: 0.985 0.02 15;
+        --muted: 0.269 0.08 15;
+        --muted-foreground: 0.708 0.05 15;
+        --accent: 0.371 0.12 15;
+        --accent-foreground: 0.985 0.02 15;
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.205 0.08 15;
+        --border: 0.35 0.08 15;
+        --input: 0.35 0.08 15;
+        --ring: 0.556 0.12 15;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Lora', 'Georgia', serif;
+    }
+    
+    [data-experience='promise'] body {
+        background: oklch(var(--promise-ivory));
+        color: oklch(var(--promise-text));
+    }
+    
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+@layer utilities {
+    /* Custom font families */
+    .font-cursive {
+        font-family: 'Great Vibes', 'Brush Script MT', cursive;
+    }
+    
+    .font-romantic {
+        font-family: 'Lora', 'Georgia', serif;
+    }
+    
+    /* Custom animations */
+    @keyframes float-petal {
+        0% {
+            transform: translateY(-10%) translateX(0) rotate(0deg);
+            opacity: 0;
+        }
+        10% {
+            opacity: 0.6;
+        }
+        90% {
+            opacity: 0.6;
+        }
+        100% {
+            transform: translateY(110vh) translateX(100px) rotate(360deg);
+            opacity: 0;
+        }
+    }
+    
+    @keyframes float-light {
+        0%, 100% {
+            transform: translate(0, 0) scale(1);
+            opacity: 0.3;
+        }
+        25% {
+            transform: translate(20px, -20px) scale(1.1);
+            opacity: 0.5;
+        }
+        50% {
+            transform: translate(-15px, 15px) scale(0.9);
+            opacity: 0.4;
+        }
+        75% {
+            transform: translate(15px, 20px) scale(1.05);
+            opacity: 0.45;
+        }
+    }
+    
+    @keyframes pulse-glow {
+        0%, 100% {
+            opacity: 1;
+            filter: drop-shadow(0 0 8px oklch(var(--rose-400)));
+        }
+        50% {
+            opacity: 0.7;
+            filter: drop-shadow(0 0 16px oklch(var(--rose-300)));
+        }
+    }
+    
+    @keyframes pulse-glow-promise {
+        0%, 100% {
+            opacity: 1;
+            filter: drop-shadow(0 0 12px oklch(var(--promise-gold)));
+        }
+        50% {
+            opacity: 0.8;
+            filter: drop-shadow(0 0 20px oklch(var(--promise-gold-dark)));
+        }
+    }
+    
+    @keyframes fade-in {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes celebration-glow {
+        0%, 100% {
+            box-shadow: 0 0 20px oklch(var(--promise-gold) / 0.3);
+        }
+        50% {
+            box-shadow: 0 0 40px oklch(var(--promise-gold) / 0.6);
+        }
+    }
+    
+    .animate-float-petal {
+        animation: float-petal linear infinite;
+    }
+    
+    .animate-float-light {
+        animation: float-light ease-in-out infinite;
+    }
+    
+    .animate-pulse-glow {
+        animation: pulse-glow 2s ease-in-out infinite;
+    }
+    
+    .animate-pulse-glow-promise {
+        animation: pulse-glow-promise 3s ease-in-out infinite;
+    }
+    
+    .animate-fade-in {
+        animation: fade-in 1s ease-out;
+    }
+    
+    .celebration-glow {
+        animation: celebration-glow 2s ease-in-out infinite;
+    }
+    
+    .animation-delay-200 {
+        animation-delay: 0.2s;
+    }
+    
+    .animation-delay-400 {
+        animation-delay: 0.4s;
+    }
+    
+    .animation-delay-600 {
+        animation-delay: 0.6s;
+    }
+    
+    .animation-delay-800 {
+        animation-delay: 0.8s;
+    }
+    
+    /* 3D card flip utilities */
+    .perspective-1000 {
+        perspective: 1000px;
+    }
+    
+    .transform-style-3d {
+        transform-style: preserve-3d;
+    }
+    
+    .backface-hidden {
+        backface-visibility: hidden;
+    }
+    
+    .rotate-y-180 {
+        transform: rotateY(180deg);
+    }
+    
+    /* Custom shadows */
+    .shadow-romantic {
+        box-shadow: 0 4px 20px oklch(var(--rose-900) / 0.5),
+                    0 0 40px oklch(var(--rose-800) / 0.3);
+    }
+    
+    .shadow-romantic-lg {
+        box-shadow: 0 8px 30px oklch(var(--rose-900) / 0.6),
+                    0 0 60px oklch(var(--rose-700) / 0.4);
+    }
+    
+    .shadow-promise {
+        box-shadow: 0 4px 20px oklch(var(--promise-gold) / 0.2),
+                    0 0 40px oklch(var(--promise-blush) / 0.3);
+    }
+    
+    /* Reduced motion support */
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+        }
+        
+        .animate-float-petal,
+        .animate-float-light,
+        .animate-pulse-glow,
+        .animate-pulse-glow-promise,
+        .celebration-glow {
+            animation: none !important;
+        }
+    }
+}

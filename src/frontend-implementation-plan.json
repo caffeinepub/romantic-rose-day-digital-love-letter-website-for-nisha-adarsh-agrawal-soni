@@ -1,0 +1,331 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Promise Day single-page experience added alongside existing Rose Day site",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "summary": "Add a separate Promise Day single-page experience while keeping the existing Rose Day experience accessible and unchanged.",
+      "acceptanceCriteria": [
+        "The existing Rose Day UI/sections remain accessible and visually unchanged.",
+        "A new Promise Day UI/sections are implemented as a separate experience (not a replacement).",
+        "A user can navigate to the Promise Day experience without breaking existing section anchor navigation for Rose Day."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add lightweight client-side experience switching between Rose Day (existing) and Promise Day (new) based on pathname (e.g., '/' vs '/promise'), while preserving the existing Rose Day section order/IDs and rendering unchanged components for Rose Day."
+        },
+        {
+          "path": "frontend/src/components/TopNav.tsx",
+          "operation": "modify",
+          "description": "Extend TopNav to support both experiences: keep the current Rose Day nav content/styling when in Rose mode, and add a Promise Day mode with its own section links plus a clear navigation control to switch between Rose Day and Promise Day without impacting Rose anchor scrolling. Use existing shadcn-ui Button; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "operation": "create",
+          "description": "Create the Promise Day single-page composition component that renders the Promise Day overlay, nav mode, music controls, all Promise Day sections, and the Promise Day footer in the required order."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/promiseDaySections.ts",
+          "operation": "create",
+          "description": "Define Promise Day section IDs/labels (and any section ordering constants) used by Promise Day navigation to ensure no coupling to Rose Day anchors."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Implement the Promise Day theme (ivory/blush/pastel red/gold), calm animations, floating lights, subtle heart glow, responsive layout, and reduced-motion support.",
+      "acceptanceCriteria": [
+        "Promise Day pages/sections use the specified palette and a calmer aesthetic than the Rose Day theme.",
+        "Animations are subtle and do not reduce readability; reduced-motion disables or minimizes motion effects.",
+        "Layout works on mobile, tablet, and desktop with no horizontal overflow."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add Promise Day design tokens and utilities (ivory/blush/pastel red/gold) scoped under a Promise Day wrapper attribute/class (e.g., [data-experience='promise']) so Rose Day variables remain unchanged; add calm glow/fade utilities and ensure reduced-motion rules also cover new Promise animations."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with Promise Day color aliases and gentle animation keyframes (e.g., slow glow, floating lights) to support the new Promise Day components without altering existing Rose Day styling semantics."
+        },
+        {
+          "path": "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+          "operation": "create",
+          "description": "Create a Promise Day floating lights overlay using the static sprite at frontend/public/assets/generated/promise-light-particle.dim_256x256.png; include subtle motion and ensure it is disabled when prefers-reduced-motion is enabled."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "operation": "modify",
+          "description": "Wrap Promise Day rendering with a dedicated scope marker (e.g., data-experience='promise') and include PromiseLightsOverlay for the Promise Day experience only."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Create the Promise Day Hero section with exact title/subtitle text and a slow-glowing heart or infinity symbol animation.",
+      "acceptanceCriteria": [
+        "Hero title and subtitle text match exactly (including punctuation and ellipsis).",
+        "Hero includes a calm, slow-glowing heart or infinity visual element/animation.",
+        "Hero maintains strong text readability over the background."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+          "operation": "create",
+          "description": "Implement Promise Day hero section using the static background frontend/public/assets/generated/promise-hero-bg.dim_1920x1080.png, rendering the exact title “Nisha, These Are My Promises to You” and subtitle “Not just for today… but for a lifetime.” with a readable overlay and a slow-glowing infinity ornament using frontend/public/assets/generated/promise-infinity-ornament.dim_512x512.png."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "operation": "modify",
+          "description": "Wire PromiseHeroSection into the Promise Day page as the first section and ensure it uses a unique Promise Day hero section id for Promise Day navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Add a “From My Heart” section with a sincere message from Adarsh emphasizing trust, loyalty, emotional safety, and choosing her every day.",
+      "acceptanceCriteria": [
+        "Section heading is present and clearly labeled “From My Heart”.",
+        "Message content explicitly references trust, loyalty, emotional safety, and choosing her every day.",
+        "Typography and spacing make the message easy to read on mobile."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/experiences/PromiseDay/sections/FromMyHeartSection.tsx",
+          "operation": "create",
+          "description": "Create the “From My Heart” section with a calm, honest message written from Adarsh that explicitly includes trust, loyalty, emotional safety, and choosing her every day; ensure mobile-first typography and spacing."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "operation": "modify",
+          "description": "Add FromMyHeartSection to the Promise Day page after the hero, ensuring it is included in Promise Day section navigation constants."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Implement “Promise Cards” with four provided sample promises as elegant interactive cards that reveal a deeper line on hover/tap with gentle motion.",
+      "acceptanceCriteria": [
+        "All four sample promises are present exactly as provided.",
+        "Cards have a clear interaction for reveal on hover (desktop) and tap (mobile).",
+        "Animations are gentle and disabled/minimized with reduced-motion."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/experiences/PromiseDay/sections/PromiseCardsSection.tsx",
+          "operation": "create",
+          "description": "Create the Promise Cards section rendering the four provided sample promises (verbatim from the Promise Day spec) as elegant interactive cards; implement hover reveal for desktop and tap-to-toggle reveal for mobile. Use shadcn-ui building blocks (e.g., Card/Button patterns as available in the project) without editing immutable ui component files; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/promiseDayContent.ts",
+          "operation": "create",
+          "description": "Add a Promise Day content module containing the four sample promises and their corresponding deeper reveal lines exactly as provided in the Promise Day spec, to keep wording consistent and easy to verify."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add Promise Day card interaction styles/animations (gentle flip or fade) and ensure they are minimized/disabled under prefers-reduced-motion."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "operation": "modify",
+          "description": "Wire PromiseCardsSection into the Promise Day page and add its section id/label to Promise Day navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Build the “Interactive Promise Quiz – My Heart’s Promises” with selectable buttons and the exact completion message plus a gentle celebratory effect respecting reduced-motion.",
+      "acceptanceCriteria": [
+        "Quiz section is clearly titled “My Heart’s Promises”.",
+        "For each quiz step/item, the user can choose one of: “Forever”, “Always”, “With All My Heart”.",
+        "Upon completion, the exact result message is displayed (including ellipsis).",
+        "A gentle celebratory visual effect is shown on completion and respects reduced-motion."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/experiences/PromiseDay/sections/PromiseQuizSection.tsx",
+          "operation": "create",
+          "description": "Implement the “My Heart’s Promises” quiz as a calm multi-step interaction with three button choices exactly: “Forever”, “Always”, “With All My Heart”; on completion, display the exact result message: “Every promise I make is written with my soul… and sealed with love.” Use existing shadcn-ui Button; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add a gentle celebratory completion effect (e.g., subtle glow burst/shimmer) that is disabled/minimized when prefers-reduced-motion is enabled."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "operation": "modify",
+          "description": "Wire PromiseQuizSection into the Promise Day page and include it in Promise Day navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Add a “Trust & Forever” section focused on safety, faith, and emotional strength with lock & key, joined hands, and infinity visuals in Promise Day style.",
+      "acceptanceCriteria": [
+        "Section content clearly discusses safety, faith, and emotional strength.",
+        "Lock & key, joined hands, and infinity visuals appear in the section.",
+        "Visuals match the minimal, elegant Promise Day art direction."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx",
+          "operation": "create",
+          "description": "Create the “Trust & Forever” section with copy centered on safety, faith, and emotional strength; render the required visuals using static assets frontend/public/assets/generated/promise-lock-key.dim_512x512.png, frontend/public/assets/generated/promise-joined-hands.dim_512x512.png, and frontend/public/assets/generated/promise-infinity-ornament.dim_512x512.png styled to match the Promise Day theme."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "operation": "modify",
+          "description": "Wire TrustForeverSection into the Promise Day page and include it in Promise Day navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Add a “Looking Ahead” section that transitions toward future proposal/marriage themes and includes the exact specified line.",
+      "acceptanceCriteria": [
+        "The exact line is present verbatim (including ellipsis).",
+        "Section tone and visuals remain calm and consistent with Promise Day."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/experiences/PromiseDay/sections/LookingAheadSection.tsx",
+          "operation": "create",
+          "description": "Create the “Looking Ahead” section with a gentle transition to future proposal/marriage themes and include the exact line: “These promises are my way of saying… I choose you forever.” (verbatim, including ellipsis)."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "operation": "modify",
+          "description": "Wire LookingAheadSection into the Promise Day page near the end, and include it in Promise Day navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Add a Promise Day footer with exact text.",
+      "acceptanceCriteria": [
+        "Footer displays the exact text with the em dash formatting.",
+        "Footer remains readable on mobile and does not overlap floating overlays/controls."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/experiences/PromiseDay/components/PromiseFooter.tsx",
+          "operation": "create",
+          "description": "Create a Promise Day footer that renders exactly: “With truth, trust, and all my love — Adarsh” and matches Promise Day styling with mobile readability."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "operation": "modify",
+          "description": "Use PromiseFooter for the Promise Day experience, ensuring fixed overlays (music controls/lights) do not visually overlap the footer area on small screens."
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Add optional Promise Day background music with autoplay-muted behavior, play/pause + mute/unmute controls, and English-only prompt text.",
+      "acceptanceCriteria": [
+        "Promise Day has background music that attempts autoplay while muted and falls back to manual play when blocked.",
+        "Controls exist for play/pause and mute/unmute.",
+        "Any prompt text (e.g., play prompt) is English-only."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BackgroundMusicControls.tsx",
+          "operation": "modify",
+          "description": "Refactor BackgroundMusicControls to support configurable audio source and theme styling while keeping Rose Day defaults unchanged. Maintain autoplay-muted attempt + blocked fallback prompt (English-only). Use existing shadcn-ui Button/Tooltip components as currently implemented; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/PromiseDayPage.tsx",
+          "operation": "modify",
+          "description": "Instantiate BackgroundMusicControls for Promise Day with a Promise Day-specific audio source and Promise Day-appropriate styling so it harmonizes with the calmer palette."
+        },
+        {
+          "path": "frontend/public/assets/audio/promise-day-theme.mp3",
+          "operation": "create",
+          "description": "Add the Promise Day background music file (soft instrumental/piano). Ensure the UI references this as a static public asset and that it is optional (site remains functional without user interaction)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "summary": "Set Promise Day page title and description metadata when viewing the Promise Day experience, while keeping Rose Day metadata for the Rose Day experience.",
+      "acceptanceCriteria": [
+        "Promise Day experience displays a Promise Day-appropriate page title/description.",
+        "No Rose Day wording appears as the Promise Day page title/description when viewing the Promise Day experience."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useExperienceMetadata.ts",
+          "operation": "create",
+          "description": "Create a small hook to set document.title and update the existing meta[name='description'] content based on the active experience (Rose vs Promise) during client-side navigation."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Call useExperienceMetadata with Promise Day-specific title/description when the Promise Day experience is active, and with the existing Rose Day title/description when Rose Day is active; ensure switching experiences updates metadata immediately."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Ensure the HTML includes a single meta[name='description'] tag suitable for runtime updating; keep Rose Day as the default initial metadata while allowing Promise Day to override at runtime when viewing the Promise Day experience."
+        }
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "summary": "Add all newly generated Promise Day images under frontend/public/assets/generated and reference them directly from the UI as static assets.",
+      "acceptanceCriteria": [
+        "All Promise Day images referenced by the UI exist under frontend/public/assets/generated.",
+        "The app loads Promise Day images via static paths (e.g., /assets/generated/...)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/promise-hero-bg.dim_1920x1080.png",
+          "operation": "create",
+          "description": "Add the generated Promise Day hero background image as a static asset."
+        },
+        {
+          "path": "frontend/public/assets/generated/promise-light-particle.dim_256x256.png",
+          "operation": "create",
+          "description": "Add the generated floating light particle sprite (transparent) as a static asset."
+        },
+        {
+          "path": "frontend/public/assets/generated/promise-infinity-ornament.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated infinity ornament image (transparent) as a static asset."
+        },
+        {
+          "path": "frontend/public/assets/generated/promise-lock-key.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated lock & key illustration (transparent) as a static asset."
+        },
+        {
+          "path": "frontend/public/assets/generated/promise-joined-hands.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated joined hands illustration (transparent) as a static asset."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/sections/PromiseHeroSection.tsx",
+          "operation": "modify",
+          "description": "Reference frontend/public/assets/generated/promise-hero-bg.dim_1920x1080.png and frontend/public/assets/generated/promise-infinity-ornament.dim_512x512.png via static public paths in the Promise Day hero UI."
+        },
+        {
+          "path": "frontend/src/components/animations/PromiseLightsOverlay.tsx",
+          "operation": "modify",
+          "description": "Reference frontend/public/assets/generated/promise-light-particle.dim_256x256.png via a static public path for the Promise Day floating lights overlay."
+        },
+        {
+          "path": "frontend/src/experiences/PromiseDay/sections/TrustForeverSection.tsx",
+          "operation": "modify",
+          "description": "Reference frontend/public/assets/generated/promise-lock-key.dim_512x512.png, frontend/public/assets/generated/promise-joined-hands.dim_512x512.png, and frontend/public/assets/generated/promise-infinity-ornament.dim_512x512.png via static public paths in the Trust & Forever section visuals."
+        }
+      ]
+    }
+  ]
+}

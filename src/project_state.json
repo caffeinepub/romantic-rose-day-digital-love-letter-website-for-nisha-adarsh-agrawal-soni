@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Build a brand-new, separate Promise Day themed romantic website dedicated to NISHA ADARSH AGRAWAL SONI, focused on commitment, trust, and forever-love with a minimal elegant design, calm animations, optional soft instrumental music, and sections for Hero, From My Heart message, Promise Cards, Interactive Promise Quiz, Trust & Forever, Looking Ahead, and Footer.",
+  "architectural_notes": [
+    "Theme (Promise Day): soft ivory, blush pink, pastel red, gold; minimal but elegant; warm, emotional, trustworthy tone.",
+    "Sections (Promise Day): Hero, From My Heart, Promise Cards, Interactive Promise Quiz, Trust & Forever, Looking Ahead, Footer.",
+    "Animations: calm and subtle (gentle floating lights, subtle heart glow, slow-glowing heart/infinity in hero); prioritize readability/performance.",
+    "Media: optional soft instrumental/piano background music with clear controls."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Dreamy Promise Day hero background with soft ivory/blush gradient, subtle bokeh lights, minimal romantic aesthetic (promise-hero-bg.dim_1920x1080.png)\n- Soft floating light particle sprite with transparency, warm gold/ivory glow (promise-light-particle.dim_256x256.png)\n- Minimal infinity symbol ornament with soft gold glow, transparent background (promise-infinity-ornament.dim_512x512.png)\n- Minimal lock and key icon/illustration with soft gold accents, transparent background (promise-lock-key.dim_512x512.png)\n- Minimal joined hands icon/illustration with soft blush/gold accents, transparent background (promise-joined-hands.dim_512x512.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-fully-responsive-rose-day-themed-website-dedicated-to-nisha-adarsh-agrawal-soni-with-these-sections-in-order-1-hero-2-love-message-personal-letter-3-rose-meanings-red-pink-white-4-memories-moments-gallery-5-final-closing-message",
+      "title": "Create a single-page, fully responsive Rose Day themed website dedicated to “Nisha adarsh agrawal soni” with these sections in order: (1) Hero, (2) Love Message (personal letter), (3) Rose Meanings (Red/Pink/White), (4) Memories/Moments gallery, (5) Final Closing message.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-hero-section-with-romantic-typography-that-includes-the-exact-headline-text-happy-rose-day-my-love-my-wife-nisha-adarsh-agrawal-soni-and-include-a-short-heartfelt-quote-about-roses-and-eternal-love-beneath-it",
+      "title": "Implement the Hero section with romantic typography that includes the exact headline text: “Happy Rose Day, My Love, My Wife Nisha adarsh agrawal soni” and include a short heartfelt quote about roses and eternal love beneath it.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-optional-background-music-on-the-homepage-with-an-autoplay-option-that-defaults-to-muted-and-provide-clear-user-controls-to-mute-unmute-and-play-pause",
+      "title": "Add optional background music on the homepage with an autoplay option that defaults to muted, and provide clear user controls to mute/unmute and play/pause.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-love-message-section-that-displays-the-full-personalized-romantic-letter-text-poetic-emotional-sincere-dedicated-to-nisha-adarsh-agrawal-soni-using-readable-line-breaks-and-elegant-styling",
+      "title": "Create a Love Message section that displays the full personalized romantic letter text (poetic, emotional, sincere) dedicated to “Nisha adarsh agrawal soni”, using readable line breaks and elegant styling.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-rose-meaning-section-with-three-distinct-rose-cards-tiles-red-pink-white-each-labeled-and-showing-a-short-meaning-statement-dedicated-to-nisha",
+      "title": "Create a Rose Meaning section with three distinct rose cards/tiles (Red, Pink, White), each labeled and showing a short meaning statement dedicated to “NISHA”.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-memories-moments-section-with-a-gallery-layout-using-placeholder-romantic-images-and-captions-including-at-least-the-caption-every-moment-with-you-is-magic",
+      "title": "Create a Memories / Moments section with a gallery layout using placeholder romantic images and captions, including at least the caption: “Every moment with you is magic.”",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-final-closing-section-that-includes-a-romantic-closing-message-conveying-this-rose-is-not-just-a-flower-it-s-my-heart-forever-yours-nisha-adarsh-agrawal-soni",
+      "title": "Create a Final Closing section that includes a romantic closing message conveying: “This rose is not just a flower, it’s my heart—forever yours, Nisha adarsh agrawal soni.”",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-smooth-romantic-animations-across-the-site-floating-rose-petals-gentle-fade-in-on-section-reveal-and-subtle-glowing-heart-effects-animations-must-be-performant-and-not-hinder-readability-accessibility",
+      "title": "Add smooth romantic animations across the site: floating rose petals, gentle fade-in on section reveal, and subtle glowing heart effects; animations must be performant and not hinder readability/accessibility.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-consistent-romantic-luxurious-visual-design-system-using-a-soft-palette-of-deep-red-rose-pink-blush-gold-and-white-with-elegant-cursive-modern-romantic-typography-soft-shadows-glowing-buttons-and-smooth-scrolling-ensure-consistent-spacing-hierarchy-and-component-styling-across-all-sections",
+      "title": "Apply a consistent romantic, luxurious visual design system using a soft palette of deep red, rose pink, blush, gold, and white, with elegant cursive + modern romantic typography, soft shadows, glowing buttons, and smooth scrolling; ensure consistent spacing, hierarchy, and component styling across all sections.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-coherent-creative-visual-theme-direction-distinct-romantic-style-and-enforce-it-consistently-across-the-website-colors-typography-ornaments-section-dividers-and-ui-micro-interactions",
+      "title": "Add a coherent creative visual theme direction (distinct romantic style) and enforce it consistently across the website (colors, typography, ornaments, section dividers, and UI micro-interactions).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-required-generated-images-as-static-assets-under-frontend-public-assets-generated-and-render-them-in-the-ui-background-petals-rose-meaning-icons-and-gallery-placeholders-without-routing-image-content-through-the-backend",
+      "title": "Add the required generated images as static assets under frontend/public/assets/generated and render them in the UI (background, petals, rose meaning icons, and gallery placeholders) without routing image content through the backend.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-brand-new-promise-day-single-page-experience-inside-the-existing-react-app-while-keeping-the-current-rose-day-experience-available-and-unchanged",
+      "title": "Implement a brand-new Promise Day single-page experience inside the existing React app while keeping the current Rose Day experience available and unchanged.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-promise-day-theme-and-design-system-soft-ivory-blush-pink-pastel-red-and-gold-tones-with-minimal-elegant-styling-calm-animations-gentle-floating-lights-and-subtle-heart-glow-ensure-it-is-responsive-and-respects-reduced-motion-preferences",
+      "title": "Create the Promise Day theme and design system (soft ivory, blush pink, pastel red, and gold tones) with minimal, elegant styling, calm animations, gentle floating lights, and subtle heart glow; ensure it is responsive and respects reduced-motion preferences.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-promise-day-hero-section-with-exact-text-title-nisha-these-are-my-promises-to-you-and-subtitle-not-just-for-today-but-for-a-lifetime-including-a-slow-glowing-heart-or-infinity-symbol-animation",
+      "title": "Implement the Promise Day Hero section with exact text: title “Nisha, These Are My Promises to You” and subtitle “Not just for today… but for a lifetime.”, including a slow-glowing heart or infinity symbol animation.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-from-my-heart-section-containing-a-sincere-message-written-from-adarsh-that-emphasizes-trust-loyalty-emotional-safety-and-choosing-her-every-day-tone-must-be-honest-emotional-and-not-exaggerated",
+      "title": "Add a “From My Heart” section containing a sincere message written from Adarsh that emphasizes trust, loyalty, emotional safety, and choosing her every day; tone must be honest, emotional, and not exaggerated.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-promise-cards-section-that-displays-the-provided-sample-promises-as-elegant-cards-that-gently-flip-or-fade-in-each-card-reveals-a-softer-deeper-line-on-hover-desktop-or-tap-mobile",
+      "title": "Create a “Promise Cards” section that displays the provided sample promises as elegant cards that gently flip or fade in; each card reveals a softer/deeper line on hover (desktop) or tap (mobile).",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-interactive-promise-quiz-my-heart-s-promises-as-a-calm-emotional-interaction-where-the-user-chooses-how-much-they-believe-each-promise-using-buttons-forever-always-with-all-my-heart-and-shows-the-exact-result-message-every-promise-i-make-is-written-with-my-soul-and-sealed-with-love",
+      "title": "Implement the “Interactive Promise Quiz – My Heart’s Promises” as a calm, emotional interaction where the user chooses how much they believe each promise using buttons (Forever / Always / With All My Heart) and shows the exact result message: “Every promise I make is written with my soul… and sealed with love.”",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-trust-forever-section-with-text-focused-on-safety-faith-and-emotional-strength-and-include-visuals-representing-lock-key-joined-hands-and-infinity-loop-as-icons-or-illustrations-consistent-with-the-promise-day-style",
+      "title": "Add a “Trust & Forever” section with text focused on safety, faith, and emotional strength, and include visuals representing lock & key, joined hands, and infinity loop (as icons or illustrations) consistent with the Promise Day style.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-looking-ahead-section-that-gently-transitions-toward-future-proposal-marriage-themes-and-includes-the-exact-line-these-promises-are-my-way-of-saying-i-choose-you-forever",
+      "title": "Add a “Looking Ahead” section that gently transitions toward future proposal/marriage themes and includes the exact line: “These promises are my way of saying… I choose you forever.”",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-promise-day-footer-that-displays-the-exact-text-with-truth-trust-and-all-my-love-adarsh",
+      "title": "Implement a Promise Day footer that displays the exact text: “With truth, trust, and all my love — Adarsh”.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-optional-promise-day-background-music-soft-instrumental-piano-using-the-same-safe-autoplay-behavior-autoplay-muted-and-user-controls-for-play-pause-and-mute-unmute-ensure-any-on-screen-prompt-text-is-in-english",
+      "title": "Add optional Promise Day background music (soft instrumental/piano) using the same safe autoplay behavior (autoplay muted) and user controls for play/pause and mute/unmute; ensure any on-screen prompt text is in English.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-user-facing-document-metadata-for-the-promise-day-experience-html-title-and-description-to-reflect-promise-day-rather-than-rose-day-while-keeping-the-rose-day-experience-metadata-available-if-it-remains-a-separately-accessible-experience",
+      "title": "Update user-facing document metadata for the Promise Day experience (HTML title and description) to reflect Promise Day rather than Rose Day, while keeping the Rose Day experience metadata available if it remains a separately accessible experience.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-newly-generated-promise-day-images-as-static-assets-under-frontend-public-assets-generated-and-reference-them-directly-from-the-ui-no-backend-image-routing",
+      "title": "Render all newly generated Promise Day images as static assets under frontend/public/assets/generated and reference them directly from the UI (no backend image routing).",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-9",
+      "summary": "Create a new separate Promise Day website (not replacing the existing Rose Day site) dedicated to NISHA ADARSH AGRAWAL SONI",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Implement Promise Day Hero section: “Nisha, These Are My Promises to You” with subtitle and slow-glowing heart/infinity animation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Add “From My Heart” section with a sincere message from Adarsh emphasizing trust, loyalty, emotional safety, and choosing her daily",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Create Promise Cards section with elegant cards that flip/fade in; each card reveals a deeper line on hover/tap",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Add Interactive Promise Quiz (“My Heart’s Promises”) using sliders/buttons (Forever/Always/With All My Heart) and show a result message with gentle celebratory effects",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Add Trust & Forever section with text focused on safety/faith/emotional strength and visuals (lock & key/joined hands/infinity)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Add Looking Ahead section with line “These promises are my way of saying… I choose you forever.” transitioning toward future proposal/marriage",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Apply Promise Day design system: soft ivory/blush/pastel red/gold tones, minimal elegant styling, calm animations, gentle floating lights and subtle heart glow",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Optional background music for Promise Day site (soft instrumental/piano) with user controls and safe autoplay behavior",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Promise Day romantic website for NISHA ADARSH AGRAWAL SONI",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

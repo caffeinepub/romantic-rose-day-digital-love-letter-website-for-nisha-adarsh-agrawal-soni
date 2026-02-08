@@ -1,0 +1,277 @@
+{
+  "kind": "build_request",
+  "title": "Build a new Promise Day romantic website (keep existing Rose Day site)",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "text": "Implement a brand-new Promise Day single-page experience inside the existing React app while keeping the current Rose Day experience available and unchanged.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-build-new",
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Build new",
+          "Create a soulful, deeply romantic Promise Day website dedicated to NISHA ADARSH AGRAWAL SONI."
+        ]
+      },
+      "acceptanceCriteria": [
+        "The existing Rose Day UI/sections remain accessible and visually unchanged.",
+        "A new Promise Day UI/sections are implemented as a separate experience (not a replacement).",
+        "A user can navigate to the Promise Day experience without breaking existing section anchor navigation for Rose Day."
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Create the Promise Day theme and design system (soft ivory, blush pink, pastel red, and gold tones) with minimal, elegant styling, calm animations, gentle floating lights, and subtle heart glow; ensure it is responsive and respects reduced-motion preferences.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Theme & Mood: Soft ivory, blush pink, pastel red, and gold tones",
+          "Gentle floating lights, subtle heart glow, calm animations",
+          "Minimal but elegant design that feels real and heartfelt"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Promise Day pages/sections use the specified palette and a calmer aesthetic than the Rose Day theme.",
+        "Animations are subtle and do not reduce readability; reduced-motion disables or minimizes motion effects.",
+        "Layout works on mobile, tablet, and desktop with no horizontal overflow."
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Implement the Promise Day Hero section with exact text: title “Nisha, These Are My Promises to You” and subtitle “Not just for today… but for a lifetime.”, including a slow-glowing heart or infinity symbol animation.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Main text: “Nisha, These Are My Promises to You”",
+          "Subtitle: “Not just for today… but for a lifetime.”",
+          "Slow-glowing heart or infinity symbol animation"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero title and subtitle text match exactly (including punctuation and ellipsis).",
+        "Hero includes a calm, slow-glowing heart or infinity visual element/animation.",
+        "Hero maintains strong text readability over the background."
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Add a “From My Heart” section containing a sincere message written from Adarsh that emphasizes trust, loyalty, emotional safety, and choosing her every day; tone must be honest, emotional, and not exaggerated.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "From My Heart Section",
+          "A sincere message written by Adarsh, expressing: Trust, Loyalty, Emotional safety, Choosing her every day",
+          "Tone: honest, emotional, not exaggerated"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section heading is present and clearly labeled “From My Heart”.",
+        "Message content explicitly references trust, loyalty, emotional safety, and choosing her every day.",
+        "Typography and spacing make the message easy to read on mobile."
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Create a “Promise Cards” section that displays the provided sample promises as elegant cards that gently flip or fade in; each card reveals a softer/deeper line on hover (desktop) or tap (mobile).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Promise Cards Section",
+          "Display promises as elegant cards that gently flip or fade in.",
+          "Each card reveals a softer, deeper line on hover or tap."
+        ]
+      },
+      "acceptanceCriteria": [
+        "All four sample promises are present exactly as provided.",
+        "Cards have a clear interaction for reveal on hover (desktop) and tap (mobile).",
+        "Animations are gentle and disabled/minimized with reduced-motion."
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Implement the “Interactive Promise Quiz – My Heart’s Promises” as a calm, emotional interaction where the user chooses how much they believe each promise using buttons (Forever / Always / With All My Heart) and shows the exact result message: “Every promise I make is written with my soul… and sealed with love.”",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Interactive Promise Quiz – “My Heart’s Promises”",
+          "She chooses how much she believes each promise",
+          "Slider or buttons like: “Forever”, “Always”, “With All My Heart”",
+          "Result Message: “Every promise I make is written with my soul… and sealed with love.”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Quiz section is clearly titled “My Heart’s Promises”.",
+        "For each quiz step/item, the user can choose one of: “Forever”, “Always”, “With All My Heart”.",
+        "Upon completion, the exact result message is displayed (including ellipsis).",
+        "A gentle celebratory visual effect is shown on completion and respects reduced-motion."
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Add a “Trust & Forever” section with text focused on safety, faith, and emotional strength, and include visuals representing lock & key, joined hands, and infinity loop (as icons or illustrations) consistent with the Promise Day style.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Trust & Forever Section",
+          "Text focused on safety, faith, and emotional strength",
+          "Visuals: lock & key, joined hands, infinity loop"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section content clearly discusses safety, faith, and emotional strength.",
+        "Lock & key, joined hands, and infinity visuals appear in the section.",
+        "Visuals match the minimal, elegant Promise Day art direction."
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Add a “Looking Ahead” section that gently transitions toward future proposal/marriage themes and includes the exact line: “These promises are my way of saying… I choose you forever.”",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Looking Ahead Section",
+          "Line: “These promises are my way of saying… I choose you forever.”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The exact line is present verbatim (including ellipsis).",
+        "Section tone and visuals remain calm and consistent with Promise Day."
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Implement a Promise Day footer that displays the exact text: “With truth, trust, and all my love — Adarsh”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Footer: “With truth, trust, and all my love — Adarsh”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer displays the exact text with the em dash formatting.",
+        "Footer remains readable on mobile and does not overlap floating overlays/controls."
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Add optional Promise Day background music (soft instrumental/piano) using the same safe autoplay behavior (autoplay muted) and user controls for play/pause and mute/unmute; ensure any on-screen prompt text is in English.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Soft instrumental or piano music (optional)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Promise Day has background music that attempts autoplay while muted and falls back to manual play when blocked.",
+        "Controls exist for play/pause and mute/unmute.",
+        "Any prompt text (e.g., play prompt) is English-only."
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "text": "Update user-facing document metadata for the Promise Day experience (HTML title and description) to reflect Promise Day rather than Rose Day, while keeping the Rose Day experience metadata available if it remains a separately accessible experience.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-build-new",
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Build new",
+          "Promise Day website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Promise Day experience displays a Promise Day-appropriate page title/description.",
+        "No Rose Day wording appears as the Promise Day page title/description when viewing the Promise Day experience."
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "text": "Render all newly generated Promise Day images as static assets under frontend/public/assets/generated and reference them directly from the UI (no backend image routing).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-build-new",
+          "msg-user-promise-day-spec"
+        ],
+        "quotes": [
+          "Build new"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All Promise Day images referenced by the UI exist under frontend/public/assets/generated.",
+        "The app loads Promise Day images via static paths (e.g., /assets/generated/...)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui or other paths listed as immutable in SYSTEM_CONTEXT.",
+    "Keep the existing Rose Day experience accessible and unchanged while adding the new Promise Day experience.",
+    "Respect prefers-reduced-motion: animations must disable/minimize when reduced motion is enabled.",
+    "Do not add any new backend canisters/services; backend remains single-actor and may remain unused for this feature."
+  ],
+  "nonGoals": [
+    "Building a backend data model for storing quiz results or user submissions.",
+    "Adding third-party authentication (only Internet Identity is supported).",
+    "Adding real-time features (no WebSockets/live chat).",
+    "Creating multiple separate deployments; this request is to implement a new Promise Day experience within the current project while preserving the Rose Day experience."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Dreamy Promise Day hero background with soft ivory/blush gradient, subtle bokeh lights, minimal romantic aesthetic (promise-hero-bg.dim_1920x1080.png)",
+      "Soft floating light particle sprite with transparency, warm gold/ivory glow (promise-light-particle.dim_256x256.png)",
+      "Minimal infinity symbol ornament with soft gold glow, transparent background (promise-infinity-ornament.dim_512x512.png)",
+      "Minimal lock and key icon/illustration with soft gold accents, transparent background (promise-lock-key.dim_512x512.png)",
+      "Minimal joined hands icon/illustration with soft blush/gold accents, transparent background (promise-joined-hands.dim_512x512.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [
+      "Build a new Promise Day themed romantic website experience dedicated to NISHA ADARSH AGRAWAL SONI (separate from the existing Rose Day experience)."
+    ],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "Use English for all user-facing text.",
+      "Promise Day visual style: soft ivory/blush/pastel red/gold, minimal and elegant, calm animations with reduced-motion support.",
+      "Optional soft instrumental/piano background music with safe autoplay-muted controls."
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

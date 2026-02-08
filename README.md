@@ -1,2 +1,3 @@
-# romantic-rose-day-digital-love-letter-website-for-nisha-adarsh-agrawal-soni
-Exported from Caffeine project: Promise Day romantic website for NISHA ADARSH AGRAWAL SONI
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`
